@@ -1,0 +1,245 @@
+header ul {
+  list-style: none;
+  padding: 1em;
+  display: flex;
+  flex-direction: row;
+  gap: 1em;
+  justify-content: left;
+}
+nav ul {
+  list-style: none;
+  text-align: center;
+  padding: 0%;
+  margin: 0%;
+}
+nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+nav a {
+  text-decoration: none;
+  color: black;
+}
+.forside header {
+  background-color: rgb(250, 250, 91);
+  border-style: double;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: left;
+  padding: 10px 20px 10px 120px;
+  position: relative;
+}
+
+.forside {
+  h1,
+  h2,
+  h3,
+  dl {
+    background-image: linear-gradient(rgb(255, 255, 162), rgb(246, 246, 84));
+    text-shadow: 2px 2px 5px rgb(255, 255, 162);
+  }
+}
+header li {
+  margin: 0;
+}
+
+.forside {
+  background-color: rgb(255, 255, 162);
+  margin: 0;
+}
+.forside {
+  p,
+  dl,
+  h1,
+  h2 {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 400;
+    font-size: x-large;
+  }
+}
+.rad {
+  p,
+  dl,
+  h1,
+  h2 {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 400;
+    font-size: x-large;
+  }
+}
+.beslutningstrae {
+  p,
+  dl,
+  h1,
+  h2 {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 400;
+    font-size: x-large;
+  }
+}
+
+p,
+h1,
+h2,
+dl,
+header {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-right: 0px;
+  margin-left: 0px;
+  padding-top: 3px;
+  padding-right: 10px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+}
+.knap {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.98em;
+  text-decoration: none;
+  background-color: rgb(254, 254, 76);
+  padding: 0.8em;
+  border-radius: 5em;
+  box-shadow: 10px 10px 5px rgb(136, 136, 81);
+  color: black;
+  border: black solid 1px;
+}
+.forside a a :link,
+a :visited {
+  background-color: rgb(254, 254, 76);
+  color: black;
+  border: #000000 solid 1px;
+  padding: 14px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  outline-style: inherit;
+  border-radius: 5em;
+}
+
+.menu a:hover,
+a:active {
+  background-color: rgb(255, 255, 162);
+  color: rgb(3, 2, 2);
+  border: #000000 solid 1px;
+  border-radius: 15px;
+  padding: 5px;
+}
+.scrollbox {
+  width: 800px;
+  height: 600px;
+  overflow-y: scroll; /* gør så man kan scrolle lodret */
+  border: 1px solid #f6f9ab;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: #ffffff;
+  text-align: left;
+  margin-left: 100px;
+}
+
+.billede1 {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.billede2 {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.trae {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+}
+
+.rad a a:link,
+a:visited {
+  color: black;
+  padding: 14px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  outline-style: inherit;
+  border-radius: 5em;
+}
+
+.rad a:hover,
+.rad a:active {
+  background-color: rgb(211, 255, 205);
+  color: rgb(3, 2, 2);
+}
+
+.rad header {
+  background-color: rgb(165, 254, 177);
+  border-style: double;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: left;
+  padding: 10px 20px 10px 120px;
+  position: relative;
+}
+.rad {
+  background-color: rgb(211, 255, 205);
+  margin: 0;
+}
+.rad {
+  h1,
+  h2,
+  h3,
+  dl {
+    background-image: linear-gradient(rgb(211, 255, 205), rgb(165, 254, 177));
+    text-shadow: 2px 2px 5px rgb(211, 255, 205);
+  }
+}
+
+.beslutningstrae a a:link,
+a:visited {
+  color: black;
+  padding: 14px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  outline-style: inherit;
+  border-radius: 5em;
+}
+
+.beslutningstrae a:hover,
+.beslutningstrae a:active {
+  background-color: rgb(253, 186, 192);
+  color: rgb(3, 2, 2);
+}
+
+.beslutningstrae header {
+  background-color: rgb(253, 166, 171);
+  border-style: double;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: left;
+  padding: 10px 20px 10px 120px;
+  position: relative;
+}
+.beslutningstrae {
+  background-color: rgb(244, 190, 194);
+  margin: 0;
+}
+.beslutningstrae {
+  h1,
+  h2,
+  h3,
+  dl {
+    background-image: linear-gradient(rgb(244, 190, 194), rgb(253, 166, 171));
+    text-shadow: 2px 2px 5px rgb(255, 148, 160);
+  }
+}
